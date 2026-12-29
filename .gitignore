@@ -1,0 +1,12 @@
+.idea
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+wallet.txt
+wallet.txt.tmp
+wallet.dat
+wallet.dat.tmp
+wallet.dat.lock
+logs/

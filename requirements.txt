@@ -1,0 +1,6 @@
+# Python 3.11–3.13. coincurve has no 3.14 wheel yet.
+# Pinned to the versions this wallet was tested with.
+
+pychainlib
+PySide6-Essentials==6.12.1    # Full PySide6 is much larger
+qasync==0.29.1

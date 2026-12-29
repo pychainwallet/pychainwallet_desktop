@@ -1,0 +1,4 @@
+# Wallet core. pychainlib is installed from PyPI.
+# Python 3.11–3.13. coincurve has no wheel for 3.14 yet.
+
+pychainlib>=0.0.1,<0.1
