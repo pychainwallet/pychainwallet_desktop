@@ -6,6 +6,10 @@ The library underneath is [pychainlib](https://pypi.org/project/pychainlib/). Th
 
 **Requirements:** Python 3.11, 3.12, or 3.13. Python 3.14 is not supported yet: `coincurve` has no ready-made build for it.
 
+## Check out our [website](https://pychainwallet.com)
+there you can download .exe, .deb, .dmg files.
+
+
 ## Screenshots
 
 Password

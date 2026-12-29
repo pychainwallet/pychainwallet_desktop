@@ -125,4 +125,8 @@ def _loop_exception(loop, context) -> None:
 
 
 if __name__ == "__main__":
+    import multiprocessing
+
+    # Windows spawn re-runs this file in scan workers. Frozen exe needs this first.
+    multiprocessing.freeze_support()
     main()
